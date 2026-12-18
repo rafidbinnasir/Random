@@ -1,0 +1,26 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "tHIS IS AN iNTRODUCTORy TO bACKEND dEV",
+  "homepage": "https://github.com/rafidbinnasir/Random#readme",
+  "bugs": {
+    "url": "https://github.com/rafidbinnasir/Random/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafidbinnasir/Random.git"
+  },
+  "license": "ISC",
+  "author": "Rafid",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {}
+}
